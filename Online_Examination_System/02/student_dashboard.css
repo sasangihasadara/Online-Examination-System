@@ -1,0 +1,188 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    background-color: #f5f5f5;
+    background-repeat: no-repeat;
+    overflow:hidden;
+  
+}
+nav{
+    position: fixed;
+    display: flex;
+    width:100%;
+    padding-top: 2vh;
+    height:7vh;
+    justify-content: center;
+    background-color: #333;
+    color:#fff ;
+    font-size: 28px;
+    font-weight: bold;
+    
+
+}
+
+
+
+nav .main_text{
+    font-size: 42px;
+}
+nav a{
+    position: relative;
+    display: flex;
+    top:0.7vh;
+    left: 15vw;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 16px;
+    padding-top: 5px;
+    height: 15px;
+    width:80px;
+    background-color: #424242;
+    box-shadow: 3px 3px 1px 1px #16000080;
+    color: #fff;
+}
+nav a:hover{
+    color: #ff954e;
+    background-color: #000146;
+    border: 2px solid #3f2819;
+
+}
+
+
+/*///////////////////////////// Side Bar ////////////////////////////////////*/
+.side_bar{
+    position: fixed;
+    display:block;
+    top:8.9vh;
+    width:15%;
+    height: 100vh;
+    background-color: #fff;
+}
+.side_bar_element{
+    position: relative;
+    top:5vh;
+    margin: 10px;
+    padding: 10px;
+}
+.side_bar_btn{
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    background-color:#333;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 2vh;
+    transform: 0.3%;
+}
+
+.side_bar_btn:hover,
+.side_bar_btn .hold{
+    background-color:#aaa;
+    color: #333;
+    cursor: pointer;
+}
+.active{
+    background-color: #aaa;
+}
+
+.side_bar_content{
+    font-size: 16px;
+    font-weight: bold;
+    max-height: 0;
+    overflow:  hidden;
+    transition: max-height 1.4s ease;
+    
+}
+
+.side_bar_content a{
+    position: relative;
+    display: flex;
+    color: #ffffff;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+    text-decoration: none;
+    
+}
+
+.side_bar_content a:hover{
+    background: #ff954e;
+    color: #112c1c;
+    font-weight: bold;
+    padding: 2px;
+
+}
+
+.active,.side_bar_btn{
+    max-height: 200px;
+}
+.cright{
+    position: fixed;
+    display:block;
+    width: 21%;
+    justify-content: center;
+    color: #888;
+    background-color: #fff;
+    padding:20px;
+    bottom: 0vh;
+    font-size: 12px;
+}
+/*///////////////////////////////// Student////////////////////////////////////*/
+.add{
+    position: relative;
+    display: flex;
+    top:66vh;
+    left:20vw;
+    width: 15vw;
+    justify-content: center;
+    padding: 10px;
+    background-color:#333;
+    
+    margin-bottom: 2vh;
+    transform: 0.3%;
+}
+.add a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+
+
+}
+.content{
+    position: absolute;
+    left:20%;
+    top:20vh;
+}
+
+table{
+    position: absolute;
+    display: table;
+    table-layout: auto;
+    border: 2px solid #333;
+    width:75vw;
+
+}
+table th, td {
+    padding: 20px;
+}
+
+table th{
+    background-color:#333;
+    color: #fff;
+}
+
+table button{
+    padding:5px;
+    margin: 5px;
+    background-color: #333;
+}
+
+table button a{
+    color:#fff;
+    text-decoration: none;
+}

@@ -1,0 +1,181 @@
+/* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #444;
+}
+
+.user-info {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    margin: 2vh;
+    padding: 5vh;
+}
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-top: 20px;
+    float: right;
+    
+}
+
+.tab-button {
+    padding: 10px 20px;
+    border: 1px solid #333;
+    cursor: pointer;
+    margin-top: 1vh;
+    margin-left:1vw; ;
+    
+}
+
+.tab-button.active {
+    background-color: #333;
+    color: white;
+}
+
+
+.inquiry-section {
+    background-color: white;
+    padding: 5vh;
+    border: 1px solid #ccc;
+    margin: 5vh;
+    width: 70vw;
+    margin-left:15vw ;
+    
+}
+
+.inquiry-section h2 {
+    text-align: center;
+}
+
+.form-group {
+    padding: 1vh;
+    align-items: center;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    width: calc(100% - 110px);
+    margin-right:2vw;
+    width: 100%;
+}
+
+textarea {
+    width: calc(100% - 20px);
+    height: 100px;
+    margin-bottom: 2vh;
+}
+
+.send-button {
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.exam-section {
+    position: relative;
+    margin-top: 20px;
+    /* top:20vh;
+    left:30%; */
+    width:60%;
+}
+
+.exam-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.exam-section li {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.exam-section h3 {
+    margin: 0;
+}
+
+.exam-section p {
+    margin: 5px 0;
+}
+
+.enroll-btn {
+    background-color: #333;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.enroll-btn a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.enroll-btn:hover {
+    background-color: #444;
+}
+
+.expand-collapse {
+    float: right;
+    cursor: pointer;
+}
+
+.expand-collapse i {
+    font-size: 18px;
+}
+
+footer {
+    position: relative;
+    top:41.8vh;
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.2);
+}

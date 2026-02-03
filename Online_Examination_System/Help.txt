@@ -1,0 +1,14 @@
+Video References:
+	https://youtu.be/72U5Af8KUpA?si=FLb8HglvnbgcH2-B – PHP CRUD
+https://youtu.be/jW5lrS6EUPM?si=2zhBhIccfuwOPdJJ – How to Database import in XAMPP Server
+https://www.youtube.com/watch?v=aAoGurfF-EY - How to Run and Execute downloaded PHP Projects
+
+
+CRUD:
+	Inquiries
+	Notice
+	Lecture
+	Student
+	Exam
+
+-Thank you-
